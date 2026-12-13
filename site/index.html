@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EU Rule of Law &amp; Regulatory Capture Evidence Dossier (CZ)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div>
+        <span class="badge">EU PUBLIC INTEREST DOSSIER &bull; LAYER A / LAYER B</span>
+        <h1 id="ui-title">Regulatory Capture &amp; Compulsory Bar Insurance Monopoly (Czechia)</h1>
+        <p id="ui-subtitle" class="subtitle">
+          Cryptographically verified primary records (1996–2026) on compulsory legal indemnity insurance, free legal aid governance, and EU law compliance (Arts. 101/106 TFEU, Solvency II, IDD, POG, Directive 2019/1937).
+        </p>
+      </div>
+      <div class="lang-switch">
+        <button id="btn-en" class="active" type="button">EN</button>
+        <button id="btn-cs" type="button">CS</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="notice-box">
+      <strong id="ui-methodology-title">Evidentiary Methodology &amp; Legal Notice:</strong>
+      <span id="ui-methodology-text">
+        All files in Layer A are verbatim public records, published insurance contracts, official gazettes, and judicial decisions verified via SHA-256 hashes. Layer B provides legal and regulatory analysis submitted for supervisory review before competent EU and national authorities. Presumption of innocence and GDPR Art. 85/86 public-interest redaction standards are strictly observed.
+      </span>
+    </section>
+
+    <section class="pillars-grid">
+      <article class="card">
+        <span class="tag">DG COMP &bull; EIOPA &bull; DG FISMA</span>
+        <h3 id="p1-title">1. 27-Year Insurance &amp; Broker Exclusivity</h3>
+        <p id="p1-desc">Master Policies No. 2904309313 / 5381655999, BPP Policy No. 2942318698 (100% primary-limit deductible &amp; 20% low-loss cashback), and Public Authority Policy No. 2964627406.</p>
+      </article>
+      <article class="card">
+        <span class="tag">DG JUST &bull; ECtHR &bull; UN CRPD</span>
+        <h3 id="p2-title">2. Access to Justice &amp; Free Legal Aid (§ 18c)</h3>
+        <p id="p2-desc">Structural conflict of interest in Bar-administered legal aid, disciplinary file access restrictions, Constitutional Court judgment Pl. US 44/21, and ECtHR Krpelik v. Czech Republic.</p>
+      </article>
+      <article class="card">
+        <span class="tag">AMLA &bull; OLAF &bull; EPPO</span>
+        <h3 id="p3-title">3. Self-Regulatory AML &amp; Whistleblower Shielding</h3>
+        <p id="p3-desc">Primary legislative records, Bar Gazette archives, and public statements documenting systemic barriers to effective whistleblower protection (Directive 2019/1937, CJEU C-494/01).</p>
+      </article>
+    </section>
+
+    <section class="controls">
+      <input type="search" id="search-input" placeholder="Search filename, contract number (e.g. 2942318698), or SHA-256..." />
+      <select id="category-select">
+        <option value="ALL">All Document Collections</option>
+      </select>
+      <a class="sha-link" href="SHA256SUMS.txt" target="_blank" rel="noopener">SHA256SUMS.txt</a>
+    </section>
+
+    <div class="stats-bar">
+      <span id="doc-counter">0 verified documents</span>
+      <span id="generated-ts"></span>
+    </div>
+
+    <section id="doc-list" class="doc-list"></section>
+  </main>
+
+  <footer class="footer container">
+    <p>Hosted via GitHub &amp; Cloudflare Pages &bull; Cryptographic Integrity: SHA-256 &bull; Public-Interest Research &amp; Whistleblowing Archive</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
